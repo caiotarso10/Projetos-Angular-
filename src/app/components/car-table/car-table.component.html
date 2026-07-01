@@ -1,0 +1,28 @@
+<div class="table-wrapper">
+  <table class="mt-2 table">
+    <thead>
+      <tr>
+        <th class="p-3">CÓDIGO - VIN</th>
+        <th class="p-3">ODÔMETRO</th>
+        <th class="p-3">NÍVEL DO COMBUSTÍVEL</th>
+        <th class="p-3">STATUS</th>
+        <th class="p-3">LAT</th>
+        <th class="p-3">LONG</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="p-3">
+          <input type="text" [(ngModel)]="vinInput" placeholder="Digite o VIN..." class="form-control" (keyup.enter)="buscarVeiculo()">
+          <button class="btn btn-primary mt-1" (click)="buscarVeiculo()">Buscar</button>
+          @if(erro) { <small class="text-danger">{{ erro }}</small> }
+        </td>
+        <td class="p-3">{{ vehicleData ? vehicleData.odometro + 'Km' : '-' }}</td>
+        <td class="p-3">{{ vehicleData ? vehicleData.nivelCombustivel + '%' : '-' }}</td>
+        <td class="p-3">{{ vehicleData ? vehicleData.status.toUpperCase() : '-' }}</td>
+        <td class="p-3">{{ vehicleData ? vehicleData.lat : '-' }}</td>
+        <td class="p-3">{{ vehicleData ? vehicleData.long : '-' }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

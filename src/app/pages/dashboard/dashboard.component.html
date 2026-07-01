@@ -1,0 +1,29 @@
+<app-menu />
+<button class="border-0 bg-transparent" (click)="logout()">
+  
+</button>
+
+<div class="dashboard">
+  <section class="d-flex gap-5 justify-content-center">
+  <div class="veiculo-card">
+    <h2>Veículos</h2>
+    <select (change)="onSelectCar($event)">
+      @for(v of veiculos; track v.id) {
+        <option value="{{ v.id }}">{{ v.vehicle }}</option>
+      }
+      
+    </select>    
+  </div>
+  
+    <app-card [titulo]="'Total de Vendas'" [valor]="veiculoSelecionado.volumetotal"/>
+    <app-card [titulo]="'Conectados'" [valor]="veiculoSelecionado.connected"/>
+    <app-card [titulo]="'Upd. Software'" [valor]="veiculoSelecionado.softwareUpdates"/>
+</section>
+
+<section class="img-section">
+<img  [src]="veiculoSelecionado.img" alt="{{veiculoSelecionado.vehicle}}">
+</section>
+   <app-car-table/>  
+<section >
+   
+</section>

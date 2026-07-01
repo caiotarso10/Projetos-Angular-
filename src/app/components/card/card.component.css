@@ -1,0 +1,20 @@
+div {
+  border-radius: 12px ;
+  border: none ;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.397);
+  padding: 16px;
+  flex: 1;
+}
+
+h2 {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #003478;
+  margin: 0;
+}
